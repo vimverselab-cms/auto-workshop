@@ -1,0 +1,60 @@
+{
+  "links": [
+    {
+      "text": "Home",
+      "href": "/",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Book",
+      "href": "/book",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Diagnose",
+      "href": "/diagnose",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Packages",
+      "href": "/packages",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Policy",
+      "href": "/policy",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Service",
+      "href": "/service",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Services",
+      "href": "/services",
+      "target": null,
+      "rel": null,
+      "title": null
+    }
+  ],
+  "cta": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

@@ -1,0 +1,89 @@
+---
+// Migrated from packages.html. Texts, links and images live in content/data/packages.json.
+import data from '../../content/data/packages.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/packages.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"packages"},"styles":["https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='aw.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#0C0F11':'#F1F1EE');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="relative overflow-hidden border-b border-line pb-14 pt-10 sm:pt-14">
+    <div class="pointer-events-none absolute inset-0 blueprint blueprint-fade" aria-hidden="true"></div>
+    <div class="container-x relative grid gap-10 lg:grid-cols-[1fr_400px] lg:items-end">
+      <div>
+        <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-[0.85rem] text-muted"><a {...cms.field('link1', 'link', { class: "hover:text-ink" })}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5"></i><span aria-current="page" {...cms.field('text1', 'text', { class: "text-ink" })}>{cms.text('text1')}</span></nav>
+        <p {...cms.field('text2', 'text', { class: "eyebrow mt-6" })}>{cms.text('text2')}</p>
+        <h1 {...cms.field('text3', 'text', { class: "h-display mt-4 !text-[clamp(2.3rem,1.4rem+3.4vw,4rem)]" })}>{cms.text('text3')}</h1>
+        <p {...cms.field('text4', 'text', { class: "lede mt-5" })}>{cms.text('text4')}</p>
+      </div>
+      <form class="panel ticked p-5 sm:p-6" id="km-form" novalidate>
+        <p {...cms.field('text5', 'text', { class: "font-mono text-[0.7rem] uppercase tracking-[0.14em] text-muted" })}>{cms.text('text5')}</p>
+        <label for="km-input" {...cms.field('text6', 'text', { class: "label mt-3 block" })}>{cms.text('text6')}</label>
+        <div class="mt-2 flex gap-2">
+          <input id="km-input" class="input" type="text" inputmode="numeric" autocomplete="off" placeholder="e.g. 86,500" maxlength="9" />
+          <button type="submit" {...cms.field('text7', 'text', { class: "btn btn-primary" })}>{cms.text('text7')}</button>
+        </div>
+        <p class="mt-3 text-[0.85rem] text-muted" id="km-result" aria-live="polite">A simple suggestion by mileage, not a diagnosis.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container-x">
+      <div class="grid gap-5 lg:grid-cols-3" id="pkg-cards"></div>
+    </div>
+  </section>
+
+  <section class="section-tight border-t border-line bg-surface-2" id="compare">
+    <div class="container-x">
+      <p {...cms.field('text8', 'text', { class: "eyebrow" })}>{cms.text('text8')}</p>
+      <h2 {...cms.field('text9', 'text', { class: "h-section mt-3 !text-[clamp(1.7rem,1.1rem+2vw,2.6rem)]" })}>{cms.text('text9')}</h2>
+      <div class="panel mt-8 hidden md:block">
+        <table class="table-x sticky-head" id="pkg-table"></table>
+      </div>
+      <div class="mt-8 grid gap-4 md:hidden" id="pkg-stacked"></div>
+      <div class="mt-10 grid gap-5 md:grid-cols-2">
+        <div class="rounded-2xl border border-line bg-surface p-6">
+          <h3 class="h-card flex items-center gap-2"><i data-lucide="circle-slash" class="h-5 w-5 text-muted"></i><span {...cms.field('text10', 'text')}>{cms.text('text10')}</span></h3>
+          <ul class="prose-copy mt-4">
+            <li {...cms.field('text11', 'text')}>{cms.text('text11')}</li>
+            <li {...cms.field('text12', 'text')}>{cms.text('text12')}</li>
+            <li {...cms.field('text13', 'text')}>{cms.text('text13')}</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border border-line bg-surface p-6">
+          <h3 class="h-card flex items-center gap-2"><i data-lucide="info" class="h-5 w-5 text-primary"></i><span {...cms.field('text14', 'text')}>{cms.text('text14')}</span></h3>
+          <ul class="prose-copy mt-4">
+            <li {...cms.field('text15', 'text')}>{cms.text('text15')}</li>
+            <li {...cms.field('text16', 'text')}>{cms.text('text16')}</li>
+            <li {...cms.field('text17', 'text')}>{cms.text('text17')}</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/estimate.js"></script>
+<script is:inline src="/assets/js/store.js"></script>
+<script is:inline src="/assets/js/shell.js"></script>
+<script is:inline src="/assets/js/packages.js"></script>
+
+</BaseLayout>

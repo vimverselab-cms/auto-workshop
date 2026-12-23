@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#F0A63C",
+    "primaryContrast": "#14171A",
+    "background": "#F1F1EE",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F7F7F4",
+    "text": "#14171A",
+    "muted": "#5D646A",
+    "border": "#DCDEDA"
+  },
+  "fonts": {
+    "heading": "'Archivo', 'ui-sans-serif', system-ui, sans-serif",
+    "body": "'Inter', 'ui-sans-serif', system-ui, sans-serif"
+  },
+  "radius": "0.75rem",
+  "containerWidth": "80rem"
+}

@@ -1,0 +1,41 @@
+{
+  "link1": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Diagnose",
+  "text2": "Symptom guide",
+  "text3": "What is the car telling you?",
+  "text4": "Pick the system, tick up to five symptoms and add a note. You get likely causes, the services that fix them and an indicative estimate you can take straight to booking.",
+  "text5": "This is a guide, not a diagnosis.",
+  "text6": "A physical inspection on the lift decides the final work and price.",
+  "text7": "1 · Choose a system",
+  "text8": "2 · Tick what you notice",
+  "text9": "3 · Anything else?",
+  "text10": "(optional)",
+  "text11": "/600 characters",
+  "text12": "Show likely causes",
+  "text13": "Clear",
+  "text14": "4 · Result board",
+  "text15": "Symptom → likely cause → fix.",
+  "text16": "Guide only · inspection decides",
+  "text17": "Running estimate · indicative",
+  "text18": "Add all to estimate",
+  "link2": {
+    "text": "Book diagnosis",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text19": "Confidence labels:",
+  "text20": "Common cause",
+  "text21": "is what we find most often,",
+  "text22": "Possible",
+  "text23": "fits the symptoms,",
+  "text24": "Check first",
+  "text25": "is something we rule out before any parts are ordered."
+}

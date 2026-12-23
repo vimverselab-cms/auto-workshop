@@ -1,0 +1,56 @@
+---
+// Migrated from service.html. Texts, links and images live in content/data/service.json.
+import data from '../../content/data/service.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/service.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"service"},"styles":["https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='aw.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#0C0F11':'#F1F1EE');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main" class="pb-24 lg:pb-0">
+  <div id="svc-root">
+    <div class="container-x py-16">
+      <div class="skeleton h-4 w-56"></div>
+      <div class="skeleton mt-6 h-12 w-2/3"></div>
+      <div class="mt-10 grid gap-8 lg:grid-cols-[1fr_360px]"><div class="skeleton h-80"></div><div class="skeleton h-80"></div></div>
+    </div>
+  </div>
+
+  <section class="section-tight border-t border-line bg-surface-2">
+    <div class="container-x">
+      <div class="flex items-end justify-between gap-4">
+        <div><p {...cms.field('text1', 'text', { class: "eyebrow" })}>{cms.text('text1')}</p><h2 {...cms.field('text2', 'text', { class: "h-section mt-3 !text-[clamp(1.6rem,1.1rem+1.6vw,2.3rem)]" })}>{cms.text('text2')}</h2></div>
+        <a {...cms.field('link1', 'link', { class: "link-arrow shrink-0" })}><span data-cms-text>{cms.text('link1.text')}</span> <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+      </div>
+      <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" id="related"></div>
+    </div>
+  </section>
+</main>
+
+<div class="sticky-bar no-print" id="sticky-bar">
+  <button type="button" data-sticky-add {...cms.field('text3', 'text', { class: "btn btn-ghost flex-1" })}>{cms.text('text3')}</button>
+  <a id="sticky-book" {...cms.field('link2', 'link', { class: "btn btn-primary flex-1" })}><span data-cms-text>{cms.text('link2.text')}</span></a>
+</div>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/estimate.js"></script>
+<script is:inline src="/assets/js/store.js"></script>
+<script is:inline src="/assets/js/shell.js"></script>
+<script is:inline src="/assets/js/service.js"></script>
+
+</BaseLayout>

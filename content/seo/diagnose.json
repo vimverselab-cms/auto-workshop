@@ -1,0 +1,27 @@
+{
+  "title": "Car Symptom Finder — Likely Causes & Estimate | Bay Seven Auto Works",
+  "description": "Pick the system and the symptoms: squeal when braking, AC blowing warm, check-engine light. See likely causes, recommended services and an indicative estimate before booking.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1652852592938-15bf8c50ab6d?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Car Symptom Finder — Likely Causes & Estimate | Bay Seven Auto Works",
+    "description": "Pick the system and the symptoms: squeal when braking, AC blowing warm, check-engine light. See likely causes, recommended services and an indicative estimate before booking.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Car Symptom Finder — Likely Causes & Estimate | Bay Seven Auto Works",
+    "description": "Pick the system and the symptoms: squeal when braking, AC blowing warm, check-engine light. See likely causes, recommended services and an indicative estimate before booking."
+  },
+  "schema": null,
+  "head": [
+    "<meta name=\"theme-color\" content=\"#F1F1EE\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

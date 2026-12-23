@@ -1,0 +1,111 @@
+---
+// Migrated from diagnose.html. Texts, links and images live in content/data/diagnose.json.
+import data from '../../content/data/diagnose.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/diagnose.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"diagnose"},"styles":["https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='aw.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#0C0F11':'#F1F1EE');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="relative overflow-hidden border-b border-line pb-12 pt-10 sm:pt-14">
+    <div class="pointer-events-none absolute inset-0 blueprint blueprint-fade" aria-hidden="true"></div>
+    <div class="container-x relative grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
+      <div>
+        <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-[0.85rem] text-muted"><a {...cms.field('link1', 'link', { class: "hover:text-ink" })}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5"></i><span aria-current="page" {...cms.field('text1', 'text', { class: "text-ink" })}>{cms.text('text1')}</span></nav>
+        <p {...cms.field('text2', 'text', { class: "eyebrow mt-6" })}>{cms.text('text2')}</p>
+        <h1 {...cms.field('text3', 'text', { class: "h-display mt-4 !text-[clamp(2.3rem,1.4rem+3.4vw,4rem)]" })}>{cms.text('text3')}</h1>
+        <p {...cms.field('text4', 'text', { class: "lede mt-5" })}>{cms.text('text4')}</p>
+      </div>
+      <div class="flex items-start gap-3 rounded-2xl border border-line bg-surface p-4 lg:max-w-[340px]">
+        <i data-lucide="info" class="mt-0.5 h-5 w-5 flex-none text-primary"></i>
+        <p class="text-[0.88rem] text-muted"><strong {...cms.field('text5', 'text', { class: "text-ink" })}>{cms.text('text5')}</strong> <span {...cms.field('text6', 'text')}>{cms.text('text6')}</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container-x">
+      <ol class="stepper max-w-[560px]" id="dx-stepper">
+        <li class="is-current">System</li><li>Symptoms</li><li>Notes</li><li>Result</li>
+      </ol>
+
+      <div class="mt-10 grid gap-8 lg:grid-cols-[300px_1fr]">
+        <div>
+          <h2 {...cms.field('text7', 'text', { class: "font-mono text-[0.72rem] uppercase tracking-[0.14em] text-muted" })}>{cms.text('text7')}</h2>
+          <div class="mt-3 grid grid-cols-2 gap-2 lg:grid-cols-1" role="tablist" aria-label="Vehicle system" id="dx-systems"></div>
+        </div>
+        <div class="panel p-5 sm:p-7">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <h2 {...cms.field('text8', 'text', { class: "font-mono text-[0.72rem] uppercase tracking-[0.14em] text-muted" })}>{cms.text('text8')}</h2>
+            <span class="chip chip-mono" id="dx-count">0 of 5 selected</span>
+          </div>
+          <div class="mt-4 grid gap-2 sm:grid-cols-2" id="dx-symptoms"></div>
+          <div class="mt-4 flex flex-wrap gap-2" id="dx-picked"></div>
+
+          <div class="mt-8 field">
+            <label class="label" for="dx-notes"><span {...cms.field('text9', 'text')}>{cms.text('text9')}</span> <span {...cms.field('text10', 'text', { class: "opt" })}>{cms.text('text10')}</span></label>
+            <textarea id="dx-notes" class="textarea" maxlength="600" placeholder="When does it happen? Cold start, at speed, after rain, when turning…"></textarea>
+            <p class="text-[0.8rem] text-muted"><span id="dx-notes-count">0</span><span {...cms.field('text11', 'text')}>{cms.text('text11')}</span></p>
+          </div>
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <button type="button" class="btn btn-primary btn-lg" id="dx-run" disabled><i data-lucide="activity" class="h-5 w-5"></i><span {...cms.field('text12', 'text')}>{cms.text('text12')}</span></button>
+            <button type="button" id="dx-clear" {...cms.field('text13', 'text', { class: "btn btn-ghost" })}>{cms.text('text13')}</button>
+            <p class="text-[0.84rem] text-muted" id="dx-hint">Select at least one symptom.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight border-t border-line bg-surface-2" id="dx-result-wrap" hidden>
+    <div class="container-x">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p {...cms.field('text14', 'text', { class: "eyebrow" })}>{cms.text('text14')}</p>
+          <h2 {...cms.field('text15', 'text', { class: "h-section mt-3 !text-[clamp(1.7rem,1.1rem+2vw,2.6rem)]" })}>{cms.text('text15')}</h2>
+        </div>
+        <span class="chip"><i data-lucide="info" class="h-4 w-4"></i><span {...cms.field('text16', 'text')}>{cms.text('text16')}</span></span>
+      </div>
+      <div class="mt-8 grid gap-5 lg:grid-cols-3" id="dx-board"></div>
+
+      <div class="estimate-bar mt-8">
+        <div class="panel flex flex-col gap-4 p-4 shadow-lift sm:flex-row sm:items-center sm:justify-between sm:p-5">
+          <div>
+            <p {...cms.field('text17', 'text', { class: "font-mono text-[0.66rem] uppercase tracking-[0.14em] text-muted" })}>{cms.text('text17')}</p>
+            <p class="mt-1 font-mono text-[1.4rem] font-semibold num" id="dx-total">৳0</p>
+            <p class="text-[0.8rem] text-muted" id="dx-total-note">Inspection fee is extra and adjusted against the repair.</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" class="btn btn-steel" id="dx-add-all"><i data-lucide="list-plus" class="h-4 w-4"></i><span {...cms.field('text18', 'text')}>{cms.text('text18')}</span></button>
+            <a id="dx-book" {...cms.field('link2', 'link', { class: "btn btn-primary" })}><i data-lucide="calendar-check" class="h-4 w-4"></i><span data-cms-text>{cms.text('link2.text')}</span></a>
+          </div>
+        </div>
+      </div>
+      <p class="mt-6 text-[0.85rem] text-muted"><span {...cms.field('text19', 'text')}>{cms.text('text19')}</span> <span {...cms.field('text20', 'text', { class: "conf conf-common" })}>{cms.text('text20')}</span> <span {...cms.field('text21', 'text')}>{cms.text('text21')}</span> <span {...cms.field('text22', 'text', { class: "conf conf-possible" })}>{cms.text('text22')}</span> <span {...cms.field('text23', 'text')}>{cms.text('text23')}</span> <span {...cms.field('text24', 'text', { class: "conf conf-check" })}>{cms.text('text24')}</span> <span {...cms.field('text25', 'text')}>{cms.text('text25')}</span></p>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/estimate.js"></script>
+<script is:inline src="/assets/js/store.js"></script>
+<script is:inline src="/assets/js/shell.js"></script>
+<script is:inline src="/assets/js/diagnose.js"></script>
+
+</BaseLayout>

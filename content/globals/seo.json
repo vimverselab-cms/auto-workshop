@@ -1,0 +1,10 @@
+{
+  "siteName": "Bay Seven Auto Works",
+  "titleTemplate": "%s · Bay Seven Auto Works",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Bay Seven Auto Works",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}

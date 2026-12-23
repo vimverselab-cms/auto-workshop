@@ -1,0 +1,19 @@
+{
+  "text1": "Often booked together",
+  "text2": "Related services",
+  "link1": {
+    "text": "All services",
+    "href": "/services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "Get an estimate",
+  "link2": {
+    "text": "Book service",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Bay Seven Auto Works",
+  "tagline": "Written estimate. Photo proof. No surprises.",
+  "logo": {
+    "src": "/favicon.svg",
+    "alt": "Bay Seven Auto Works",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "eager"
+  },
+  "email": "service@bayseven.example",
+  "phone": "01711-000777",
+  "address": "Plot 14, Road 3, Tejgaon I/A, Dhaka 1208",
+  "social": []
+}

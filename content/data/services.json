@@ -1,0 +1,26 @@
+{
+  "link1": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Services",
+  "text2": "Service catalogue",
+  "text3": "Every service, coded and priced.",
+  "text4": "Filter by system, budget, time or warranty. Prices are indicative ranges for a typical sedan, including parts and labour.",
+  "link2": {
+    "text": "Not sure? Diagnose",
+    "href": "/diagnose",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text5": "Filters",
+  "text6": "Filters",
+  "text7": "Show results",
+  "text8": "Search services",
+  "text9": "Sort",
+  "text10": "Recently viewed"
+}

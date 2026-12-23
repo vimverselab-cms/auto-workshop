@@ -1,0 +1,334 @@
+---
+// Migrated from index.html. Texts, links and images live in content/data/home.json.
+import data from '../../content/data/home.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/home.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"index"},"styles":["https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='aw.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#0C0F11':'#F1F1EE');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+
+  
+  <section class="hero pb-20 pt-10 sm:pt-14 lg:pb-28">
+    <div class="pointer-events-none absolute inset-0 blueprint blueprint-fade" aria-hidden="true"></div>
+    <div class="container-x relative grid items-center gap-14 lg:grid-cols-[0.95fr_1.05fr] lg:gap-10">
+      <div class="relative z-10 max-w-[36rem]">
+        <div class="flex flex-wrap items-center gap-2.5">
+          <span class="chip"><span class="dot"></span><span {...cms.field('text1', 'text')}>{cms.text('text1')}</span></span>
+          <span {...cms.field('text2', 'text', { class: "chip chip-mono" })}>{cms.text('text2')}</span>
+        </div>
+        <h1 class="h-display mt-7"><span {...cms.field('text3', 'text')}>{cms.text('text3')}</span> <span {...cms.field('text4', 'text', { class: "thin" })}>{cms.text('text4')}</span> <span class="relative inline-block"><span {...cms.field('text5', 'text', { class: "relative z-10" })}>{cms.text('text5')}</span><span class="absolute inset-x-0 bottom-[0.06em] z-0 h-[0.24em] bg-primary" aria-hidden="true"></span></span> <span {...cms.field('text6', 'text')}>{cms.text('text6')}</span></h1>
+        <p {...cms.field('text7', 'text', { class: "lede mt-6" })}>{cms.text('text7')}</p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a {...cms.field('link1', 'link', { class: "btn btn-primary btn-lg" })}><i data-lucide="stethoscope" class="h-5 w-5"></i><span data-cms-text>{cms.text('link1.text')}</span></a>
+          <a {...cms.field('link2', 'link', { class: "btn btn-ghost btn-lg" })}><i data-lucide="calendar-check" class="h-5 w-5"></i><span data-cms-text>{cms.text('link2.text')}</span></a>
+        </div>
+        <dl class="mt-10 grid max-w-[32rem] grid-cols-3 gap-4 border-t border-line pt-6">
+          <div><dt {...cms.field('text8', 'text', { class: "font-mono text-[0.68rem] uppercase tracking-[0.14em] text-muted" })}>{cms.text('text8')}</dt><dd class="mt-1 font-head text-[1.7rem] font-extrabold leading-none tracking-tight"><span data-count-to="11840" {...cms.field('text9', 'text')}>{cms.text('text9')}</span></dd></div>
+          <div><dt {...cms.field('text10', 'text', { class: "font-mono text-[0.68rem] uppercase tracking-[0.14em] text-muted" })}>{cms.text('text10')}</dt><dd class="mt-1 font-head text-[1.7rem] font-extrabold leading-none tracking-tight"><span data-count-to="93" {...cms.field('text11', 'text')}>{cms.text('text11')}</span>%</dd></div>
+          <div><dt {...cms.field('text12', 'text', { class: "font-mono text-[0.68rem] uppercase tracking-[0.14em] text-muted" })}>{cms.text('text12')}</dt><dd class="mt-1 font-head text-[1.7rem] font-extrabold leading-none tracking-tight"><span data-config="labourMonths">6</span> <span {...cms.field('text13', 'text', { class: "text-base font-semibold text-muted" })}>{cms.text('text13')}</span></dd></div>
+        </dl>
+      </div>
+
+      <div class="relative pb-16 lg:pb-10 lg:pl-6">
+        <div class="hero-frame">
+          <img fetchpriority="high" data-parallax="-0.03" onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image1', 'image')} />
+          <div class="absolute left-4 top-4 z-[2] flex items-center gap-2 rounded-lg bg-black/45 px-3 py-1.5 font-mono text-[0.7rem] tracking-[0.14em] text-white backdrop-blur">
+            <span class="h-1.5 w-1.5 rounded-full bg-primary"></span><span {...cms.field('text14', 'text')}>{cms.text('text14')}</span> </div>
+        </div>
+
+        <div class="estimate-card -bottom-2 left-0 sm:left-[-6%] lg:-left-10">
+          <div class="flex items-center justify-between">
+            <span {...cms.field('text15', 'text', { class: "code-tag" })}>{cms.text('text15')}</span>
+            <span {...cms.field('text16', 'text', { class: "font-mono text-[0.68rem] uppercase tracking-[0.12em] text-muted" })}>{cms.text('text16')}</span>
+          </div>
+          <p {...cms.field('text17', 'text', { class: "mt-3 text-[0.95rem] font-semibold leading-snug" })}>{cms.text('text17')}</p>
+          <p {...cms.field('text18', 'text', { class: "mt-1 text-[0.78rem] text-muted" })}>{cms.text('text18')}</p>
+          <div class="mt-4 grid grid-cols-[1fr_auto] items-end gap-3 border-t border-line pt-4">
+            <div>
+              <p {...cms.field('text19', 'text', { class: "font-mono text-[0.66rem] uppercase tracking-[0.14em] text-muted" })}>{cms.text('text19')}</p>
+              <p {...cms.field('text20', 'text', { class: "mt-1 font-mono text-[1.15rem] font-semibold num" })}>{cms.text('text20')}</p>
+            </div>
+            <div class="w-[104px]">
+              <div class="gauge" data-gauge="72" aria-label="Brake health score 72 out of 100" role="img">
+                <svg viewBox="0 0 200 112" aria-hidden="true">
+                  <path class="g-track" d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke-width="14" stroke-linecap="round"></path>
+                  <path class="g-fill" d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke-width="14" stroke-dasharray="251.3" stroke-dashoffset="251.3"></path>
+                  <g class="g-needle"><line x1="100" y1="100" x2="100" y2="34" stroke-width="4" stroke-linecap="round"></line></g>
+                  <circle class="g-hub" cx="100" cy="100" r="9"></circle><circle class="g-hub-in" cx="100" cy="100" r="3.5"></circle>
+                </svg>
+              </div>
+              <p class="-mt-1 text-center font-mono text-[0.66rem] text-muted"><span {...cms.field('text21', 'text')}>{cms.text('text21')}</span> <span data-gauge-value>0</span></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="spec-chip -right-1 top-[12%] sm:right-[-3%]" data-parallax="0.04"><b {...cms.field('text22', 'text')}>{cms.text('text22')}</b><span {...cms.field('text23', 'text')}>{cms.text('text23')}</span></div>
+        <div class="spec-chip right-[6%] top-[50%] hidden sm:flex" data-parallax="0.07"><b {...cms.field('text24', 'text')}>{cms.text('text24')}</b><span {...cms.field('text25', 'text')}>{cms.text('text25')}</span></div>
+        <div class="spec-chip bottom-[4%] right-[2%]" data-parallax="0.02"><b {...cms.field('text26', 'text')}>{cms.text('text26')}</b><span {...cms.field('text27', 'text')}>{cms.text('text27')}</span></div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="border-y border-line bg-surface py-5" aria-label="Our promises">
+    <div class="marquee" tabindex="0">
+      <ul class="marquee-track text-[0.95rem] font-semibold">
+        <li class="flex items-center gap-3"><i data-lucide="truck" class="h-5 w-5 text-primary"></i><span {...cms.field('text28', 'text')}>{cms.text('text28')}</span></li>
+        <li class="flex items-center gap-3"><i data-lucide="file-text" class="h-5 w-5 text-primary"></i><span {...cms.field('text29', 'text')}>{cms.text('text29')}</span></li>
+        <li class="flex items-center gap-3"><i data-lucide="shield-check" class="h-5 w-5 text-primary"></i><span {...cms.field('text30', 'text')}>{cms.text('text30')}</span></li>
+        <li class="flex items-center gap-3"><i data-lucide="package-check" class="h-5 w-5 text-primary"></i><span {...cms.field('text31', 'text')}>{cms.text('text31')}</span></li>
+        <li class="flex items-center gap-3"><i data-lucide="camera" class="h-5 w-5 text-primary"></i><span {...cms.field('text32', 'text')}>{cms.text('text32')}</span></li>
+        <li class="flex items-center gap-3"><i data-lucide="hand-coins" class="h-5 w-5 text-primary"></i><span {...cms.field('text33', 'text')}>{cms.text('text33')}</span></li>
+      </ul>
+    </div>
+  </section>
+
+  
+  <section class="section" id="finder">
+    <div class="container-x">
+      <div class="grid gap-6 lg:grid-cols-[1fr_auto] lg:items-end">
+        <div class="reveal">
+          <p {...cms.field('text34', 'text', { class: "eyebrow" })}>{cms.text('text34')}</p>
+          <h2 {...cms.field('text35', 'text', { class: "h-section torque-line mt-4 max-w-[18ch]" })}>{cms.text('text35')}</h2>
+        </div>
+        <p {...cms.field('text36', 'text', { class: "lede reveal reveal-d1 lg:max-w-[42ch]" })}>{cms.text('text36')}</p>
+      </div>
+
+      <div class="mt-12 grid gap-6 lg:grid-cols-[260px_1fr]">
+        <div>
+          <p {...cms.field('text37', 'text', { class: "mb-3 font-mono text-[0.7rem] uppercase tracking-[0.14em] text-muted" })}>{cms.text('text37')}</p>
+          <div class="grid grid-cols-2 gap-2 lg:grid-cols-1" role="tablist" aria-label="Vehicle system" id="finder-systems"></div>
+        </div>
+        <div class="grid gap-6 xl:grid-cols-[1fr_1.05fr]">
+          <div class="panel p-5 sm:p-6">
+            <div class="flex items-center justify-between gap-3">
+              <p {...cms.field('text38', 'text', { class: "font-mono text-[0.7rem] uppercase tracking-[0.14em] text-muted" })}>{cms.text('text38')}</p>
+              <span class="font-mono text-[0.7rem] text-muted" id="finder-count">0 / 3</span>
+            </div>
+            <div class="mt-4 grid gap-2" id="finder-symptoms"></div>
+          </div>
+          <div class="panel-steel ticked relative overflow-hidden p-5 sm:p-6" aria-live="polite">
+            <p {...cms.field('text39', 'text', { class: "font-mono text-[0.7rem] uppercase tracking-[0.14em] text-[#9FB3BB]" })}>{cms.text('text39')}</p>
+            <div class="mt-4" id="finder-result"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section bg-surface-2 border-y border-line" id="services">
+    <div class="container-x">
+      <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+        <div class="reveal">
+          <p {...cms.field('text40', 'text', { class: "eyebrow" })}>{cms.text('text40')}</p>
+          <h2 {...cms.field('text41', 'text', { class: "h-section torque-line mt-4" })}>{cms.text('text41')}</h2>
+          <p {...cms.field('text42', 'text', { class: "lede mt-6" })}>{cms.text('text42')}</p>
+        </div>
+        <a {...cms.field('link3', 'link', { class: "link-arrow shrink-0" })}><span data-cms-text>{cms.text('link3.text')}</span> <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+      </div>
+      <div class="mt-10 flex flex-wrap gap-2" id="home-svc-filters"></div>
+      <div class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" id="home-services"></div>
+    </div>
+  </section>
+
+  
+  <section class="section" id="packages">
+    <div class="container-x">
+      <div class="grid gap-6 lg:grid-cols-[1fr_1fr] lg:items-end">
+        <div class="reveal">
+          <p {...cms.field('text43', 'text', { class: "eyebrow" })}>{cms.text('text43')}</p>
+          <h2 {...cms.field('text44', 'text', { class: "h-section torque-line mt-4" })}>{cms.text('text44')}</h2>
+        </div>
+        <div class="reveal reveal-d1 lg:text-right">
+          <a {...cms.field('link4', 'link', { class: "link-arrow" })}><span data-cms-text>{cms.text('link4.text')}</span> <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+        </div>
+      </div>
+      <div class="mt-12 grid gap-5 lg:grid-cols-3" id="home-packages"></div>
+    </div>
+  </section>
+
+  
+  <section class="section-tight panel-steel !rounded-none" id="how">
+    <div class="container-x">
+      <div class="grid gap-10 lg:grid-cols-[0.8fr_2fr]">
+        <div class="reveal">
+          <p {...cms.field('text45', 'text', { class: "eyebrow !text-[#9FB3BB]" })}>{cms.text('text45')}</p>
+          <h2 {...cms.field('text46', 'text', { class: "h-section mt-4 text-white" })}>{cms.text('text46')}</h2>
+          <p {...cms.field('text47', 'text', { class: "mt-5 max-w-[34ch] text-[#B5C3C8]" })}>{cms.text('text47')}</p>
+        </div>
+        <ol class="grid gap-4 sm:grid-cols-2">
+          <li class="reveal rounded-2xl border border-white/10 bg-white/[0.04] p-6">
+            <span {...cms.field('text48', 'text', { class: "step-num" })}>{cms.text('text48')}</span>
+            <h3 {...cms.field('text49', 'text', { class: "h-card mt-3 text-white" })}>{cms.text('text49')}</h3>
+            <p {...cms.field('text50', 'text', { class: "mt-2 text-[0.94rem] text-[#B5C3C8]" })}>{cms.text('text50')}</p>
+          </li>
+          <li class="reveal reveal-d1 rounded-2xl border border-white/10 bg-white/[0.04] p-6">
+            <span {...cms.field('text51', 'text', { class: "step-num" })}>{cms.text('text51')}</span>
+            <h3 {...cms.field('text52', 'text', { class: "h-card mt-3 text-white" })}>{cms.text('text52')}</h3>
+            <p {...cms.field('text53', 'text', { class: "mt-2 text-[0.94rem] text-[#B5C3C8]" })}>{cms.text('text53')}</p>
+          </li>
+          <li class="reveal reveal-d2 rounded-2xl border border-white/10 bg-white/[0.04] p-6">
+            <span {...cms.field('text54', 'text', { class: "step-num" })}>{cms.text('text54')}</span>
+            <h3 {...cms.field('text55', 'text', { class: "h-card mt-3 text-white" })}>{cms.text('text55')}</h3>
+            <p {...cms.field('text56', 'text', { class: "mt-2 text-[0.94rem] text-[#B5C3C8]" })}>{cms.text('text56')}</p>
+          </li>
+          <li class="reveal reveal-d3 rounded-2xl border border-white/10 bg-white/[0.04] p-6">
+            <span {...cms.field('text57', 'text', { class: "step-num" })}>{cms.text('text57')}</span>
+            <h3 {...cms.field('text58', 'text', { class: "h-card mt-3 text-white" })}>{cms.text('text58')}</h3>
+            <p {...cms.field('text59', 'text', { class: "mt-2 text-[0.94rem] text-[#B5C3C8]" })}>{cms.text('text59')}</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section" id="workshop">
+    <div class="container-x">
+      <div class="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+        <div class="relative grid grid-cols-6 gap-4">
+          <div class="col-span-4 overflow-hidden rounded-2xl reveal">
+            <img onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image2', 'image', { class: "h-full w-full object-cover" })} />
+          </div>
+          <div class="col-span-2 flex flex-col gap-4">
+            <div class="overflow-hidden rounded-2xl reveal reveal-d1">
+              <img onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image3', 'image', { class: "aspect-square w-full object-cover" })} />
+            </div>
+            <div class="overflow-hidden rounded-2xl reveal reveal-d2">
+              <img onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image4', 'image', { class: "aspect-square w-full object-cover" })} />
+            </div>
+          </div>
+          <div class="absolute -bottom-8 left-4 right-4 sm:left-8 sm:right-auto sm:w-[320px] panel ticked p-5 shadow-lift reveal reveal-d3">
+            <div class="flex items-center gap-4">
+              <img onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image5', 'image', { class: "h-16 w-16 rounded-xl object-cover" })} />
+              <div>
+                <p {...cms.field('text60', 'text', { class: "font-head text-[1.05rem] font-bold leading-tight" })}>{cms.text('text60')}</p>
+                <p {...cms.field('text61', 'text', { class: "text-[0.82rem] text-muted" })}>{cms.text('text61')}</p>
+                <p {...cms.field('text62', 'text', { class: "mt-1 font-mono text-[0.68rem] uppercase tracking-[0.1em] text-muted" })}>{cms.text('text62')}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-10 lg:pt-0">
+          <p {...cms.field('text63', 'text', { class: "eyebrow reveal" })}>{cms.text('text63')}</p>
+          <h2 {...cms.field('text64', 'text', { class: "h-section torque-line mt-4 reveal" })}>{cms.text('text64')}</h2>
+          <p {...cms.field('text65', 'text', { class: "lede mt-6 reveal" })}>{cms.text('text65')}</p>
+          <ul class="mt-8 grid gap-3 sm:grid-cols-2" id="equipment-list"></ul>
+          <div class="mt-8 flex items-start gap-4 rounded-2xl border border-line bg-surface p-5 reveal">
+            <span class="grid h-11 w-11 flex-none place-items-center rounded-xl bg-primary text-primary-ink"><i data-lucide="hand" class="h-5 w-5"></i></span>
+            <div>
+              <p {...cms.field('text66', 'text', { class: "font-semibold" })}>{cms.text('text66')}</p>
+              <p {...cms.field('text67', 'text', { class: "mt-1 text-[0.92rem] text-muted" })}>{cms.text('text67')}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section bg-surface-2 border-y border-line" id="estimates">
+    <div class="container-x grid gap-12 lg:grid-cols-[1.3fr_0.7fr]">
+      <div>
+        <p {...cms.field('text68', 'text', { class: "eyebrow reveal" })}>{cms.text('text68')}</p>
+        <h2 {...cms.field('text69', 'text', { class: "h-section torque-line mt-4 reveal" })}>{cms.text('text69')}</h2>
+        <div class="panel mt-10 overflow-hidden reveal">
+          <div class="scroll-x">
+            <table class="table-x min-w-[560px]">
+              <thead><tr><th scope="col" {...cms.field('text70', 'text')}>{cms.text('text70')}</th><th scope="col" {...cms.field('text71', 'text')}>{cms.text('text71')}</th><th scope="col" {...cms.field('text72', 'text')}>{cms.text('text72')}</th><th scope="col"><span {...cms.field('text73', 'text', { class: "visually-hidden" })}>{cms.text('text73')}</span></th></tr></thead>
+              <tbody id="estimate-table"></tbody>
+            </table>
+          </div>
+        </div>
+        <p {...cms.field('text74', 'text', { class: "mt-4 text-[0.85rem] text-muted" })}>{cms.text('text74')}</p>
+      </div>
+      <div class="lg:pt-24">
+        <h3 {...cms.field('text75', 'text', { class: "h-card reveal" })}>{cms.text('text75')}</h3>
+        <div class="mt-4 reveal" id="why-range">
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false" aria-controls="why-1" id="why-1-btn"><span {...cms.field('text76', 'text')}>{cms.text('text76')}</span><span class="acc-icon"><i data-lucide="plus" class="h-4 w-4"></i></span></button>
+            <div class="acc-panel" id="why-1" role="region" aria-labelledby="why-1-btn"><div><p {...cms.field('text77', 'text')}>{cms.text('text77')}</p></div></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false" aria-controls="why-2" id="why-2-btn"><span {...cms.field('text78', 'text')}>{cms.text('text78')}</span><span class="acc-icon"><i data-lucide="plus" class="h-4 w-4"></i></span></button>
+            <div class="acc-panel" id="why-2" role="region" aria-labelledby="why-2-btn"><div><p {...cms.field('text79', 'text')}>{cms.text('text79')}</p></div></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false" aria-controls="why-3" id="why-3-btn"><span {...cms.field('text80', 'text')}>{cms.text('text80')}</span><span class="acc-icon"><i data-lucide="plus" class="h-4 w-4"></i></span></button>
+            <div class="acc-panel" id="why-3" role="region" aria-labelledby="why-3-btn"><div><p {...cms.field('text81', 'text')}>{cms.text('text81')}</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section" id="coverage">
+    <div class="container-x grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
+      <div>
+        <p {...cms.field('text82', 'text', { class: "eyebrow reveal" })}>{cms.text('text82')}</p>
+        <h2 {...cms.field('text83', 'text', { class: "h-section torque-line mt-4 reveal" })}>{cms.text('text83')}</h2>
+        <p {...cms.field('text84', 'text', { class: "lede mt-6 reveal" })}>{cms.text('text84')}</p>
+        <ul class="mt-8 grid grid-cols-2 gap-x-6 gap-y-2.5 sm:grid-cols-3" id="area-list"></ul>
+        <div class="mt-8 flex flex-wrap items-center gap-3 reveal">
+          <span class="chip chip-amber" id="outside-fee">Outside areas: ৳500</span>
+          <a id="outside-wa" {...cms.field('link5', 'link', { class: "link-arrow" })}><span data-cms-text>{cms.text('link5.text')}</span> <i data-lucide="arrow-up-right" class="h-4 w-4"></i></a>
+        </div>
+      </div>
+      <div class="area-map blueprint reveal" id="area-map" role="img" aria-label="Map-style panel of free pickup areas around the workshop in Tejgaon"></div>
+    </div>
+  </section>
+
+  
+  <section class="section bg-surface-2 border-t border-line" id="reviews">
+    <div class="container-x">
+      <div class="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+        <div class="reveal">
+          <p {...cms.field('text85', 'text', { class: "eyebrow" })}>{cms.text('text85')}</p>
+          <h2 {...cms.field('text86', 'text', { class: "h-section torque-line mt-4" })}>{cms.text('text86')}</h2>
+        </div>
+        <div class="flex gap-2">
+          <button type="button" class="icon-btn" data-slide="-1" aria-label="Previous reviews"><i data-lucide="arrow-left" class="h-5 w-5"></i></button>
+          <button type="button" class="icon-btn" data-slide="1" aria-label="Next reviews"><i data-lucide="arrow-right" class="h-5 w-5"></i></button>
+        </div>
+      </div>
+      <div class="slider mt-10" id="review-slider"></div>
+
+      <div class="mt-24 grid gap-10 lg:grid-cols-[0.8fr_1.2fr]" id="faq">
+        <div class="reveal">
+          <p {...cms.field('text87', 'text', { class: "eyebrow" })}>{cms.text('text87')}</p>
+          <h2 {...cms.field('text88', 'text', { class: "h-section torque-line mt-4" })}>{cms.text('text88')}</h2>
+          <p {...cms.field('text89', 'text', { class: "lede mt-6" })}>{cms.text('text89')}</p>
+        </div>
+        <div id="faq-list"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/estimate.js"></script>
+<script is:inline src="/assets/js/store.js"></script>
+<script is:inline src="/assets/js/shell.js"></script>
+<script is:inline src="/assets/js/app.js"></script>
+
+</BaseLayout>
